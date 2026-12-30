@@ -1,0 +1,78 @@
+{
+  "dataset_shape": [
+    2500,
+    16
+  ],
+  "attrition_rate": 0.2484,
+  "soft_voting_weights": {
+    "LogisticRegression": 1.5,
+    "RandomForest": 1.5,
+    "SVC_RBF": 1.0,
+    "GradientBoosting": 2.5
+  },
+  "models": [
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.84,
+      "precision": 0.7391,
+      "recall": 0.5484,
+      "f1": 0.6296,
+      "roc_auc": 0.8726,
+      "cv_5fold_accuracy": 0.8225
+    },
+    {
+      "model": "Voting_Soft_Weighted",
+      "accuracy": 0.838,
+      "precision": 0.759,
+      "recall": 0.5081,
+      "f1": 0.6087,
+      "roc_auc": 0.8598,
+      "cv_5fold_accuracy": 0.8195
+    },
+    {
+      "model": "GradientBoosting",
+      "accuracy": 0.832,
+      "precision": 0.7222,
+      "recall": 0.5242,
+      "f1": 0.6075,
+      "roc_auc": 0.8488,
+      "cv_5fold_accuracy": 0.8135
+    },
+    {
+      "model": "Voting_Soft_Uniform",
+      "accuracy": 0.834,
+      "precision": 0.7531,
+      "recall": 0.4919,
+      "f1": 0.5951,
+      "roc_auc": 0.86,
+      "cv_5fold_accuracy": 0.8205
+    },
+    {
+      "model": "Voting_Hard",
+      "accuracy": 0.828,
+      "precision": 0.7639,
+      "recall": 0.4435,
+      "f1": 0.5612,
+      "roc_auc": NaN,
+      "cv_5fold_accuracy": 0.821
+    },
+    {
+      "model": "SVC_RBF",
+      "accuracy": 0.818,
+      "precision": 0.72,
+      "recall": 0.4355,
+      "f1": 0.5427,
+      "roc_auc": 0.8346,
+      "cv_5fold_accuracy": 0.8145
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.814,
+      "precision": 0.7246,
+      "recall": 0.4032,
+      "f1": 0.5181,
+      "roc_auc": 0.8429,
+      "cv_5fold_accuracy": 0.8095
+    }
+  ]
+}
